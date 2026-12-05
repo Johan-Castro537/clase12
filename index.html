@@ -5,19 +5,19 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>StudentFlow</title>
-    <link rel="icon" type="image/jpeg" href="./IMG/mini_logo.jpeg">
-    <link rel="stylesheet" href="./css/styles.css">
-    <link rel="stylesheet" href="./css/materia-list.css">
-    <link rel="stylesheet" href="./css/sidebar1.css">
-    <link rel="stylesheet" href="./css/tareas-list.css">
-    <link rel="stylesheet" href="./css/calendario.css">
+    <link rel="icon" type="image/jpeg" href="./imagenes/mini_logo.jpeg">
+    <link rel="stylesheet" href="./CSS/styles.css">
+    <link rel="stylesheet" href="./CSS/materias_list.css">
+    <link rel="stylesheet" href="./CSS/sidebar.css">
+    <link rel="stylesheet" href="./CSS/tareas_list.css">
+    <link rel="stylesheet" href="./CSS/calendario.css">
 </head>
 
 <body>
     <main class="wireframe-shell">
         <aside class="wireframe-sidebar" aria-label="Barra lateral">
             <div class="sidebar-brand">
-                <img src="./IMG/logotipo.jpeg" alt="Logo de StudentFlow">
+                <img src="./imagenes/logotipo.jpeg" alt="Logo de StudentFlow">
             </div>
             <nav class="sidebar-nav">
                 <a href="#" class="sidebar-nav-link">
@@ -62,24 +62,24 @@
         </section>
     </main>
 
-    <script src="./js/Materias-list.js"></script>
-    <script src="./js/Tareas-list.js"></script>
-    <script src="./js/Calendario.js"></script>
+    <script src="./JS/Materias_list.js"></script>
+    <script src="./JS/Tareas_list.js"></script>
+    <script src="./JS/Calendario.js"></script>
     <script>
         const componentSlot = document.getElementById("Materias-component-slot");
         const navLinks = document.querySelectorAll(".sidebar-nav-link[data-view]");
 
         const views = {
             materias: {
-                html: "./componentes/materias-list.html",
+                html: "./componentes/materias_list.html",
                 init: () => initMateriasModule(),
             },
             tareas: {
-                html: "./componentes/tareas-list.html",
+                html: "./componentes/tareas_list.html",
                 init: () => initTareasModule(),
             },
             calendario: {
-                html: "./componentes/calendario-view.html",
+                html: "./componentes/calendario_view.html",
                 init: () => initCalendarioModule(),
             },
         };

@@ -332,8 +332,8 @@ async function initCalendarioModule() {
     try {
         const [matRes, semRes, entRes, recRes] = await Promise.all([
             fetch("./BD/materias.json"),
-            fetch("./BD/calendario-semanal.json"),
-            fetch("./BD/proximas-entregas.json"),
+            fetch("./BD/calendario_semanal.json"),
+            fetch("./BD/proximas_entregas.json"),
             fetch("./BD/recordatorios.json"),
         ]);
 
